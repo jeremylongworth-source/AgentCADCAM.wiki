@@ -1,0 +1,1 @@
+AgentCADCAM is a review and planning project. No output authorizes physical execution. See [Safety and approvals](https://github.com/jeremylongworth-source/AgentCADCAM/wiki/Safety-and-Approvals) and the [governing roadmap](https://github.com/jeremylongworth-source/AgentCADCAM/blob/main/ROADMAP.md).
